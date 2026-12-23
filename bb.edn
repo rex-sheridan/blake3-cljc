@@ -1,0 +1,5 @@
+{:paths ["src" "test"]
+ :deps {}
+ :tasks {test {:doc "Run the library suite under Babashka."
+               :requires ([blake3.runner :as runner])
+               :task (runner/-main)}}}
